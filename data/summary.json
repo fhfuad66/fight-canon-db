@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-13T02:50:09+00:00",
+  "updated_at": "2026-12-14T02:35:57+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-12",
-    "last_event": "UFC 335: Oliveira vs. Lopes",
-    "last_event_id": 62076
+    "last_event_date": "2026-12-13",
+    "last_event": "Deep - Tokyo Impact 2026 6th Round",
+    "last_event_id": 62114
   },
   "rows": {
-    "fighters": 181154,
-    "fighter_aliases": 213589,
-    "promotions": 12466,
-    "promotion_aliases": 12435,
+    "fighters": 181178,
+    "fighter_aliases": 213620,
+    "promotions": 12467,
+    "promotion_aliases": 12436,
     "merged_ids": 11,
-    "events": 61928,
-    "event_aliases": 65726,
-    "event_cards": 61923,
-    "non_pro_bouts": 3164,
-    "event_pages": 76151,
-    "fights": 374901,
-    "fight_aliases": 386513,
-    "fight_participants": 749802,
-    "round_stats": 77312,
+    "events": 61942,
+    "event_aliases": 65740,
+    "event_cards": 61937,
+    "non_pro_bouts": 3236,
+    "event_pages": 76158,
+    "fights": 374974,
+    "fight_aliases": 386592,
+    "fight_participants": 749948,
+    "round_stats": 77334,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
-    "judge_scores": 112032,
-    "media_scores": 116360,
-    "odds": 52396
+    "judge_scores": 112086,
+    "media_scores": 116434,
+    "odds": 52412
   }
 }
