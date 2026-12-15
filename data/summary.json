@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:35:57+00:00",
+  "updated_at": "2026-12-15T08:18:52+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
     "last_event_date": "2026-12-13",
@@ -7,24 +7,24 @@
     "last_event_id": 62114
   },
   "rows": {
-    "fighters": 181178,
-    "fighter_aliases": 213620,
-    "promotions": 12467,
-    "promotion_aliases": 12436,
+    "fighters": 181206,
+    "fighter_aliases": 213653,
+    "promotions": 12475,
+    "promotion_aliases": 12444,
     "merged_ids": 11,
-    "events": 61942,
-    "event_aliases": 65740,
-    "event_cards": 61937,
-    "non_pro_bouts": 3236,
-    "event_pages": 76158,
-    "fights": 374974,
-    "fight_aliases": 386592,
-    "fight_participants": 749948,
+    "events": 61952,
+    "event_aliases": 65750,
+    "event_cards": 61947,
+    "non_pro_bouts": 3299,
+    "event_pages": 76203,
+    "fights": 375025,
+    "fight_aliases": 386643,
+    "fight_participants": 750050,
     "round_stats": 77334,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
     "judge_scores": 112086,
     "media_scores": 116434,
-    "odds": 52412
+    "odds": 52420
   }
 }
