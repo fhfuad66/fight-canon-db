@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-19T16:08:17+00:00",
+  "updated_at": "2026-12-20T16:26:59+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-19",
-    "last_event": "ZFN - Z-Fight Night 5",
-    "last_event_id": 62179
+    "last_event_date": "2026-12-20",
+    "last_event": "Pancrase - 369",
+    "last_event_id": 62194
   },
   "rows": {
-    "fighters": 181285,
-    "fighter_aliases": 213744,
-    "promotions": 12484,
-    "promotion_aliases": 12453,
+    "fighters": 181319,
+    "fighter_aliases": 213788,
+    "promotions": 12485,
+    "promotion_aliases": 12454,
     "merged_ids": 11,
-    "events": 61993,
-    "event_aliases": 65791,
-    "event_cards": 61988,
-    "non_pro_bouts": 3509,
-    "event_pages": 76245,
-    "fights": 375239,
-    "fight_aliases": 386857,
-    "fight_participants": 750478,
+    "events": 62017,
+    "event_aliases": 65815,
+    "event_cards": 62012,
+    "non_pro_bouts": 3641,
+    "event_pages": 76246,
+    "fights": 375391,
+    "fight_aliases": 387010,
+    "fight_participants": 750782,
     "round_stats": 77334,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
     "judge_scores": 112086,
     "media_scores": 116434,
-    "odds": 52454
+    "odds": 52502
   }
 }
