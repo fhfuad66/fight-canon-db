@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-24T17:54:14+00:00",
+  "updated_at": "2026-12-25T17:55:10+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-20",
-    "last_event": "Pancrase - 369",
-    "last_event_id": 62194
+    "last_event_date": "2026-12-25",
+    "last_event": "ACA 211 - Tumenov vs. Vartanyan",
+    "last_event_id": 62255
   },
   "rows": {
-    "fighters": 181365,
-    "fighter_aliases": 213853,
+    "fighters": 181373,
+    "fighter_aliases": 213864,
     "promotions": 12497,
     "promotion_aliases": 12466,
     "merged_ids": 11,
-    "events": 62040,
-    "event_aliases": 65840,
-    "event_cards": 62035,
-    "non_pro_bouts": 3790,
-    "event_pages": 76311,
-    "fights": 375512,
-    "fight_aliases": 387131,
-    "fight_participants": 751024,
+    "events": 62048,
+    "event_aliases": 65848,
+    "event_cards": 62043,
+    "non_pro_bouts": 3878,
+    "event_pages": 76312,
+    "fights": 375552,
+    "fight_aliases": 387171,
+    "fight_participants": 751104,
     "round_stats": 77382,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
     "judge_scores": 112122,
     "media_scores": 116448,
-    "odds": 52502
+    "odds": 52520
   }
 }
