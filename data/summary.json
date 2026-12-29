@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-28T21:18:25+00:00",
+  "updated_at": "2026-12-29T18:28:32+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-26",
-    "last_event": "Deep - Osaka Impact 2026 6th Round",
-    "last_event_id": 62270
+    "last_event_date": "2026-12-29",
+    "last_event": "Oktagon MMA - Oktagon 100: Jotko vs. Muradov",
+    "last_event_id": 62300
   },
   "rows": {
-    "fighters": 181410,
-    "fighter_aliases": 213907,
-    "promotions": 12500,
-    "promotion_aliases": 12469,
+    "fighters": 181423,
+    "fighter_aliases": 213923,
+    "promotions": 12501,
+    "promotion_aliases": 12470,
     "merged_ids": 11,
-    "events": 62068,
-    "event_aliases": 65868,
-    "event_cards": 62063,
-    "non_pro_bouts": 4033,
-    "event_pages": 76346,
-    "fights": 375667,
-    "fight_aliases": 387286,
-    "fight_participants": 751334,
-    "round_stats": 77382,
+    "events": 62073,
+    "event_aliases": 65874,
+    "event_cards": 62068,
+    "non_pro_bouts": 4034,
+    "event_pages": 76350,
+    "fights": 375677,
+    "fight_aliases": 387296,
+    "fight_participants": 751354,
+    "round_stats": 77386,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
     "judge_scores": 112122,
     "media_scores": 116448,
-    "odds": 52534
+    "odds": 52536
   }
 }
