@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-30T22:14:04+00:00",
+  "updated_at": "2026-12-31T18:27:20+00:00",
   "coverage": {
     "first_event_date": "1963-12-02",
-    "last_event_date": "2026-12-29",
-    "last_event": "Oktagon MMA - Oktagon 100: Jotko vs. Muradov",
-    "last_event_id": 62300
+    "last_event_date": "2026-12-31",
+    "last_event": "Rizin FF - Super Rizin 6: Shiwasu no Owarinagoya Gekokujo Matsuri",
+    "last_event_id": 62308
   },
   "rows": {
-    "fighters": 181427,
-    "fighter_aliases": 213931,
-    "promotions": 12509,
-    "promotion_aliases": 12478,
+    "fighters": 181448,
+    "fighter_aliases": 213958,
+    "promotions": 12510,
+    "promotion_aliases": 12479,
     "merged_ids": 11,
-    "events": 62075,
-    "event_aliases": 65876,
-    "event_cards": 62070,
-    "non_pro_bouts": 4040,
-    "event_pages": 76380,
-    "fights": 375709,
-    "fight_aliases": 387328,
-    "fight_participants": 751418,
+    "events": 62080,
+    "event_aliases": 65881,
+    "event_cards": 62075,
+    "non_pro_bouts": 4095,
+    "event_pages": 76389,
+    "fights": 375744,
+    "fight_aliases": 387363,
+    "fight_participants": 751488,
     "round_stats": 77418,
     "smartcage_round_stats": 3548,
     "sofascore_round_stats": 19814,
     "judge_scores": 112122,
     "media_scores": 116448,
-    "odds": 52548
+    "odds": 52576
   }
 }
